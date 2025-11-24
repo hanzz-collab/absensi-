@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "system": "Neon Absensi OSIS",
+    "version": "2.1.0",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "lastUpdated": "2024-01-01T00:00:00.000Z",
+    "lastSync": "2024-01-01T00:00:00.000Z",
+    "totalRecords": 0,
+    "autoSync": true
+  },
+  "settings": {
+    "autoReset": true,
+    "cloudSync": true,
+    "theme": "default"
+  },
+  "attendance": []
+}
